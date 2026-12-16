@@ -33,10 +33,59 @@
             </aside>
 
             <section class="registration-card pdf-panel" aria-label="Dokumen ketentuan lomba">
+                <div class="pdf-actions">
+                    <a
+                        class="download-guide-button"
+                        href="{{ asset('juknis.pdf') }}"
+                        download="juknis-fun-aquatic.pdf"
+                    >
+                        <span aria-hidden="true">↓</span>
+                        Download PDF Guide
+                    </a>
+                </div>
                 <iframe src="{{ asset('juknis.pdf') }}" title="Ketentuan Lomba"></iframe>
             </section>
             @push('styles')
 <link rel="stylesheet" href="{{ asset('assets/css/rules-button.css') }}">
+<style>
+    .pdf-actions {
+        padding: 16px 16px 0;
+    }
+
+    .download-guide-button {
+        display: inline-flex;
+        min-height: 48px;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 18px;
+        border-radius: 12px;
+        background: #0ea5e9;
+        color: #fff;
+        font-weight: 700;
+        text-decoration: none;
+    }
+
+    .download-guide-button:hover {
+        background: #0284c7;
+    }
+
+    .download-guide-button:focus-visible {
+        outline: 3px solid #bae6fd;
+        outline-offset: 3px;
+    }
+
+    @media (max-width: 640px) {
+        .pdf-actions {
+            padding: 14px 14px 0;
+        }
+
+        .download-guide-button {
+            display: flex;
+            width: 100%;
+        }
+    }
+</style>
 @endpush
         </div>
     </div>

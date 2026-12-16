@@ -262,7 +262,7 @@
                 </div>
 
                 <p class="ticket-period">
-                    ▦ Berlaku 5 November – 24 November
+                    ▦ Berlaku 5 November – 14 Desember
                 </p>
 
                 <ul>
@@ -306,7 +306,7 @@
                 </div>
 
                 <p class="ticket-period">
-                    ▦ Berlaku 25 November – 10 Januari
+                    ▦ Berlaku 15 Desember – 10 Januari
                 </p>
 
                 <ul>
